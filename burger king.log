@@ -1,0 +1,14 @@
+2026-05-08T09:08:31.610807185Z [err]  npm warn config production Use `--omit=dev` instead.
+2026-05-08T09:08:31.610812144Z [inf]  > next dev -p 4028
+2026-05-08T09:08:31.610813821Z [inf]  
+2026-05-08T09:08:31.610819058Z [inf]  
+2026-05-08T09:08:31.610819176Z [inf]  > burgerking@0.1.0 start
+2026-05-08T09:08:31.610824204Z [err]   ⚠ You are using a non-standard "NODE_ENV" value in your environment. This creates inconsistencies in the project and is strongly advised against. Read more: https://nextjs.org/docs/messages/non-standard-node-env
+2026-05-08T09:08:31.762272173Z [inf]     ▲ Next.js 15.1.11
+2026-05-08T09:08:31.762277093Z [inf]     - Local:        http://localhost:4028
+2026-05-08T09:08:31.762280548Z [inf]     - Network:      http://10.231.161.18:4028
+2026-05-08T09:08:31.762284140Z [inf]     - Environments: .env
+2026-05-08T09:08:31.762287637Z [inf]  
+2026-05-08T09:08:31.762291829Z [inf]   ✓ Starting...
+2026-05-08T09:08:31.857662034Z [inf]  Starting Container
+2026-05-08T09:08:32.605845957Z [inf]   ✓ Ready in 953ms
